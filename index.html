@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Skincare Product Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🧴 AI Skincare Product Analytics</h1>
+        <p>AI-Driven Review & Sentiment Analysis for Natural Skincare</p>
+    </header>
+
+    <nav>
+        <button onclick="goHome()">Home</button>
+        <button onclick="goAbout()">About</button>
+        <button onclick="goPrediction()">Prediction</button>
+        <button onclick="goRating()">Rating</button>
+    </nav>
+
+    <main id="content">
+        <h2>Welcome</h2>
+        <p>
+            This system analyzes customer reviews of skincare products using
+            Machine Learning and Natural Language Processing.
+        </p>
+
+        <p>
+            Supported domains include Ayurveda, Siddha, Homeopathy, Herbal,
+            Organic and Modern skincare products.
+        </p>
+    </main>
+
+    <footer>
+        <p>Final Year Project | AI Skincare Analytics</p>
+    </footer>
+
+<script>
+    function goHome() {
+        document.getElementById("content").innerHTML = `
+            <h2>Home</h2>
+            <p>AI-based skincare review analysis system.</p>`;
+    }
+
+    function goAbout() {
+        document.getElementById("content").innerHTML = `
+            <h2>About Project</h2>
+            <p>
+                This project uses Machine Learning and NLP to analyze skincare
+                product reviews and predict customer sentiment.
+            </p>`;
+    }
+
+    function goPrediction() {
+        window.open("http://localhost:8501", "_blank");
+    }
+
+    function goRating() {
+        window.open("http://localhost:8501", "_blank");
+    }
+</script>
+
+</body>
+</html>
